@@ -1,7 +1,9 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+    reactStrictMode: true,
+    images: {
+        domains: ['static2.finnhub.io', 'image.cnbcfm.com'], // add the Finnhub domain
+    },
 };
 
-export default nextConfig;
+module.exports = nextConfig;
